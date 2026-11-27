@@ -1,0 +1,823 @@
+{
+  "schematics": {
+    "c55a87d4674c4c228e704e060351f1ac": {
+      "name": "Schematic1",
+      "sheets": [
+        {
+          "name": "P1",
+          "id": 1,
+          "uuid": "e005efe7d8bd49bfa615874227d6d132"
+        }
+      ]
+    }
+  },
+  "pcbs": {
+    "c76a081bb30d4207a2763d201238f2df": "PCB1"
+  },
+  "panels": {},
+  "symbols": {
+    "0573070efe894257abea6eb218fa0ec3": {
+      "source": "2924fbcaaec048e389651912b4384f34|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Sheet-Symbol_A4",
+      "version": "1734001332",
+      "type": 20
+    },
+    "2eb6bf3eb64a4addad8d9f7db8e1250e": {
+      "source": "4619ba65fda042218d3c71025837de14|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Sensors\",\"Gas Sensors\"]",
+      "title": "MQ-5",
+      "version": "1724667037",
+      "type": 2
+    },
+    "aa7ed2d26e6c4445b47dee82011c3ff6": {
+      "source": "ee4327607e624db188d6c36b55965dc1|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Amplifiers/Comparators\",\"Comparators\"]",
+      "title": "LM393N",
+      "version": "1672828838",
+      "type": 2
+    },
+    "5c578a5076ed4e6693f8579d94bbb3b5": {
+      "source": "bf4acf595b02444a94f61a379d94b3b6|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Through Hole Resistors\"]",
+      "title": "MF2WS-5.1Ω±1% T",
+      "version": "1737519396",
+      "type": 2
+    },
+    "6600c50468a14fdc941e3d0b8747cb71": {
+      "source": "a51bf48ece7d4fc38bda9cfefade6105|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "0.1UF 50V",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Capacitors\",\"Aluminum Electrolytic Capacitors - Leaded\"]",
+      "title": "0.1UF 50V",
+      "version": "1678096564",
+      "type": 2
+    },
+    "7e18ae3a913846e6aec412bfd4d4d758": {
+      "source": "5bf104f1e575459c8ba1f645e3ac2e2b|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Potentiometers, Variable Resistors\"]",
+      "title": "3362P-1-103_C118956",
+      "version": "1713463498",
+      "type": 2
+    },
+    "01232631ea52454eb921d4513985b3c0": {
+      "source": "72572b35616347b78fbed58d1acb6276|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Optoelectronics\",\"LED Indication - Discrete\"]",
+      "title": "DY-5173URD/SN-A3(EL)(HF)",
+      "version": "1733705155",
+      "type": 2
+    },
+    "1cc11475c95d41a2b8036bc90b82d1d3": {
+      "source": "a4f4c42cbd384d35a5d6c6cf6bffb3c6|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Power-5V",
+      "version": "1723254129",
+      "type": 18
+    },
+    "f4f08a775c8c453295ab8352eb7ed84f": {
+      "source": "1c18ed5a06f64a07bdb5b0cf525b3d9e|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Ground-GND",
+      "version": "1649575362",
+      "type": 18
+    },
+    "43f7992ba8b947b6898e7f7ba220ee1c": {
+      "source": "32648c1bd72f428b928ac2605cdd920b|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]",
+      "title": "PZ254V-11-03P_C2937625",
+      "version": "1734513001",
+      "type": 2
+    },
+    "282fb75aebab4ac3b18224b6b9e6888b": {
+      "source": "9144ddc5e1664dc394aac8412d1f0b9d|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]",
+      "title": "PZ254V-11-04P_C2691448",
+      "version": "1705565129",
+      "type": 2
+    },
+    "c393c7914185421aaa3dcae01ea8ab4b": {
+      "source": "d7167df5d22a46e28284509dedfad680|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Netport-IN",
+      "version": "1649575449",
+      "type": 19
+    },
+    "6d54a10df2d046fc9940acc4a449e422": {
+      "source": "23eb87d710cd4a50b8134e33c8ab2334|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Power Management (PMIC)\",\"Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\"]",
+      "title": "7805",
+      "version": "1701154502",
+      "type": 2
+    },
+    "549c0c3f0ba4440aac4bbb9a2f76db27": {
+      "source": "dc321566c4e1468caca451e85c0ae291|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Audio Products / Vibration Motors\",\"Buzzers\"]",
+      "title": "QMB-09B-03",
+      "version": "1736928601",
+      "type": 2
+    }
+  },
+  "footprints": {
+    "2a1d517f221f434482b6d0370b6d99aa": {
+      "title": "SENSOR-TH_MQ-5",
+      "source": "873c3f2c9ef743ed9e78a5f6f37dda62|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1649681638",
+      "type": 4,
+      "desc": ";插件",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SENSOR-TH\"]"
+    },
+    "dbd68e2bae8f424586f41513be4be4a8": {
+      "title": "DIP-8_L9.7-W6.4-P2.54-LS7.6-BL",
+      "source": "dacddd47567d4d35a92e679fc16245e3|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1649814473",
+      "type": 4,
+      "desc": ";PDIP-8;DIP-8;CDIP-8;-;SMD-8P;PG-DIP-8;DIP8;DIP;PDIP-8-300mil;DIP-8L;DIP-7;HDIP-8;DIP-8_300mil;DIP-8 Gull Wing;DIP-8C;MDIP-8;CERDIP-8;SPST-NO;DIP-4;DIP-8-2.54mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"DIP-8\"]"
+    },
+    "1aaafb12cd284e0fa9c762ae51d2944e": {
+      "title": "RES-TH_BD4.5-L11.5-P15.50-D0.7",
+      "source": "9e21523fbcc24181a12800e5fb4626db|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1653026545",
+      "type": 4,
+      "desc": ";插件;轴向引线;轴向引线,4.5x11.5mm;插件,4.5x11.5mm;轴向引线,4.5x11mm;插件,4.5x11mm;RES-TH_BD4.5-L11.5-P15.50-D0.7",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-TH\"]"
+    },
+    "52a4ebf4358f43fb8b55d4f6c20e7bf0": {
+      "title": "CAP-TH_BD5.0-P2.00-D0.8-FD",
+      "source": "292840077b2a49219956e7e962ac461c|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1680834571",
+      "type": 4,
+      "desc": ";插件,D22xL50mm;插件,D5xL11mm;插件;插件,D5xL5mm;插件,D5xL7mm;径向引线,5x11mm;直插,D5xL11mm;插件,5x11mm;插件,D5xL12mm;插件,D5xL8mm;插件,D5xL9mm;插件,5x7mm;插件,D5.5xL10mm;插件,5.5x9mm;插件,D5xL11.5mm;插件,D5.5xL11mm;插件,5x9mm;插件,D5xL3mm;插件,D4.5xL7mm;插件,5x8mm;插件,D5xL10mm;插件,D5.5xL9mm;插件,D5xL8.5mm;5*11;Radial,5x7mm;Radial,5x9mm;Radial,5x11mm;插件,P=1.85mm;5x5.5",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"CAP-TH\"]"
+    },
+    "c742a64fcf484789860a710b4bb01f07": {
+      "title": "RES-ADJ-TH_3362P",
+      "source": "62c3633f78d3493ca08579475229748c|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1721984746",
+      "type": 4,
+      "desc": ";插件;3362P;VR-3362P",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-ADJ-TH\"]"
+    },
+    "a90c99b8d42b4227869dc7e043e7fc5b": {
+      "title": "LED-TH_L7.1-W2.4-FD",
+      "source": "189e03eb641a4d379c9eb40fe0ea0192|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1725424819",
+      "type": 4,
+      "desc": ";插件,D=7.1mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"LED-TH\"]"
+    },
+    "f9831406a2d54a41b4242bbe22f19768": {
+      "title": "HDR-TH_3P-P2.54-V-M",
+      "source": "bc2ff976810a48acb7d332a3f5644853|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1732936955",
+      "type": 4,
+      "desc": ";插件,P=2.54mm;直插,P=2.54mm;2.54MM间距单排插针3P/高度11mm;SIP3_2_54;HDR1X2/红色;HDR1X3/黄色;TH-3P,P=2.54mm;P=2.54mm;HDR-1X3_750X250X581P;HDR-TH_3P-P2.54;TH-3P",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "220da39cf67e4c7782372b450990d9fe": {
+      "title": "HDR-TH_4P-P2.54-V-M",
+      "source": "57d336e1e96f4aaa8c3a89c958ef5846|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1665378101",
+      "type": 4,
+      "desc": ";插件,P=2.54mm;ThroughHole;Through Hole;HDR-TH_4P-P2.54-V-M;SWD;插件;TH-4P,P=2.54mm;TH-4P;-",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "1e192dfd18cc4f98905e1b36d6e79cb7": {
+      "title": "TO-220-3_L10.0-W4.5-P2.54-L",
+      "source": "f9c8628765fb473ea9825dbd9e72f21a|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1649422929",
+      "type": 4,
+      "desc": ";TO-220;TO-220-3;TO-220B;TO-220-3L;TO-220AB;PG-TO-220-3;SUPER220;PG-TO220-3-1;P-TO220-3-1;FULLPAK220;TO-220FP;-;I2PAK;TO-220F;I2PAK(TO-262);TO-220SIS;TO-220FB-3L;TO-220F(TO-220IS);SOP-8;TO-220(TO-220-3);PG-TO220-3;TO-220AB-R;TO-220AB-L;TO-220BK;TO-220AK;TO-220C;TO-220MF;TO-220HF;TO-220IS;TO-220F1;TO-220FP-AB;TO-220AB-3;TO-220A;TO-220-3_4.5X10.0X2.54P;TO-220-3_L10.0-W4.5-P2.54-L;TO-252;TO-220FPAB-3;TO-220-AB;插件;ITO-220S;TO-220FL;TO-220-3-31;TO-220F-3;TO-220-3-1;TO-220-FP;TO-220-Isolated-Tab;TO-220-FullPack;TO-220FJD-3L;TO-220-3-FP;TO-220-3F;TO-220FM;TO-220FP-3;TO-220SIS-3;TO-220AB-3L;TO-263-3",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"TO-220-3\"]"
+    },
+    "052f80a4a28c458fb8ca00441718d9d1": {
+      "title": "BUZ-TH_BD9.0-P4.00-D0.6-FD",
+      "source": "5728b0aae1514bb19a3692c851ea9d37|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1708136497",
+      "type": 4,
+      "desc": ";插件,D=9mm;插件,P=4mm;插件;插件,D=9.2mm;-;9042;Through Hole;TH-2P;BUZ-TH_BD9.0-P4.00-D0.6-FD;th;BUZ-TH;直插9*5.5mm;DIP;插件,D=4mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"BUZ-TH\"]"
+    }
+  },
+  "devices": {
+    "be3050e483f047b898e39ad89d00a663": {
+      "title": "Sheet-Symbol_A4",
+      "attributes": {
+        "@Project Name": "Project Name",
+        "@Page Count": "3",
+        "@Update Date": "2021.11.05",
+        "@Create Date": "2021.11.05",
+        "@Schematic Name": "Schematic Name",
+        "@Page No": "1",
+        "@Page Name": "P1",
+        "Company": "SenBox",
+        "Reviewed": "",
+        "Version": "V1.0",
+        "Page Size": "A4",
+        "Part Number": "",
+        "Drawn": "",
+        "Name": "",
+        "@Create Time": "",
+        "@Update Time": "",
+        "Symbol": "0573070efe894257abea6eb218fa0ec3",
+        "Description": "",
+        "Footprint": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "5350f3eb55bb4053a33f1326ce27e859|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1734001332",
+      "custom_tags": "[\"\",\"\"]"
+    },
+    "55c166ce84c340d096c8572c3aa59e6b": {
+      "title": "MQ-5",
+      "attributes": {
+        "LCSC Part Name": "可燃气体传感器",
+        "Supplier Part": "C99297",
+        "Manufacturer": "Winsen(炜盛)",
+        "Manufacturer Part": "MQ-5",
+        "Supplier Footprint": "插件",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20170405/1491356131836.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "2eb6bf3eb64a4addad8d9f7db8e1250e",
+        "Designator": "U?",
+        "Footprint": "2a1d517f221f434482b6d0370b6d99aa",
+        "3D Model": "cc790c5250ee4a328487ab04f45a811c",
+        "3D Model Title": "SENSOR-TH_MQ-5",
+        "3D Model Transform": "748.03,748.03,0,0,0,0,0,0,-196.85",
+        "Name": "={Manufacturer Part}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221231/C5BCB77592D4F1665A4873BD9A87B9D4.jpg"
+      ],
+      "source": "72e8a3e95c484ac5a7415930d279e4ba|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660158499",
+      "custom_tags": "[\"Sensors\",\"Gas Sensors\"]"
+    },
+    "933bcd0a77b643a4b3bb50708f9470e1": {
+      "title": "LM393N",
+      "attributes": {
+        "LCSC Part Name": "双路差动比较器",
+        "Supplier Part": "C725322",
+        "Manufacturer": "HGSEMI(华冠)",
+        "Manufacturer Part": "LM393N",
+        "Supplier Footprint": "DIP-8",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200820/C725322_C46EBBBE971B817B9F055C15254D1754.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "aa7ed2d26e6c4445b47dee82011c3ff6",
+        "Designator": "U?",
+        "Footprint": "dbd68e2bae8f424586f41513be4be4a8",
+        "3D Model": "a8bac6eeccc0425a9a0e97d4bc021b13",
+        "3D Model Title": "DIP-8_L9.8-W6.6-H3.5-LS7.62-P2.54",
+        "3D Model Transform": "385.826,311.8104,0,0,0,0,0,0,-118.11",
+        "Name": "={Manufacturer Part}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230104/01952EBB3A14D731A82E1D519B5759D9.jpg"
+      ],
+      "source": "129013e67b054e75818e28add45b3e3e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664310985",
+      "custom_tags": "[\"Amplifiers/Comparators\",\"Comparators\"]"
+    },
+    "f22322c331244a2ab0ee1c1aa658b8dd": {
+      "title": "MF2WS-5.1Ω±1% T",
+      "attributes": {
+        "LCSC Part Name": "5.1Ω ±1% 2W 金属膜电阻",
+        "Supplier Part": "C119554",
+        "Manufacturer": "CCO(千志电子)",
+        "Manufacturer Part": "MF2WS-5.1Ω±1% T",
+        "Supplier Footprint": "插件,D4.5xL11.5mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190910/C427326_62A6D058BC0FF74963A2F22379CA06CE.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "5c578a5076ed4e6693f8579d94bbb3b5",
+        "Designator": "R?",
+        "Footprint": "1aaafb12cd284e0fa9c762ae51d2944e",
+        "3D Model": "8b0857061f8946c6a07589a1899f724d",
+        "3D Model Title": "RES-TH_BD4.5-L11.5-P15.50",
+        "3D Model Transform": "633.857,177.952,0,0,0,0,0,0,-137.795",
+        "Type": "Metal Film Resistors",
+        "Value": "5.1Ω",
+        "Tolerance": "±1%",
+        "Voltage-Supply(Max)": "350V",
+        "Power(Watts)": "2W",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Metal Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Voltage-Supply(Max):350V Power(Watts):2W Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
+      },
+      "description": "Type:Metal Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Voltage-Supply(Max):350V Power(Watts):2W Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230101/4E76AD628414A47C32671273E21C052B.jpg"
+      ],
+      "source": "cc61ba5e72a548d68481d6e11a696931|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660422920",
+      "custom_tags": "[\"Resistors\",\"Through Hole Resistors\"]"
+    },
+    "e82c5450fbb04e3b83edc28734b8e2e9": {
+      "title": "KM104M050D11RR0VH2FP0",
+      "attributes": {
+        "LCSC Part Name": "100nF ±20% 50V",
+        "Supplier Part": "C28061",
+        "Manufacturer": "CX(承兴)",
+        "Manufacturer Part": "KM104M050D11RR0VH2FP0",
+        "Supplier Footprint": "插件,D5xL11mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20211027/06D6BA3719C264B639DC286D935D03EA.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "6600c50468a14fdc941e3d0b8747cb71",
+        "Designator": "C?",
+        "Footprint": "52a4ebf4358f43fb8b55d4f6c20e7bf0",
+        "3D Model": "a6753ac7f17a4fce96dd233a0f76b154",
+        "3D Model Title": "CAP-TH_D5.0×H7.0×P2.0",
+        "3D Model Transform": "197.091,196.7911,0,0,0,0,0,0,-137.795",
+        "Value": "100nF",
+        "Tolerance": "±20%",
+        "Rated Voltage": "",
+        "Lead Spacing": "",
+        "φD": "",
+        "L": "",
+        "Lifetime @ Temp": "1000hrs@105℃",
+        "Name": "={Value}",
+        "Description": "Capacitance:100nF Tolerance:±20% Tolerance:±20% Rated Voltage: Lead Spacing: φD: L: Lifetime @ Temp:1000hrs@105℃"
+      },
+      "description": "Capacitance:100nF Tolerance:±20% Tolerance:±20% Rated Voltage: Lead Spacing: φD: L: Lifetime @ Temp:1000hrs@105℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221229/04319408431611164884C7017D7C6193.jpg"
+      ],
+      "source": "ecea60ea421046bab47ce91bc9049b1f|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664136017",
+      "custom_tags": "[\"Capacitors\",\"Aluminum Electrolytic Capacitors - Leaded\"]"
+    },
+    "dbe10e0d160747b0a236b07f6babc6cc": {
+      "title": "3362P-1-103_C118956",
+      "attributes": {
+        "LCSC Part Name": "10kΩ ±10%",
+        "Supplier Part": "C118956",
+        "Manufacturer": "BOCHEN(博晨)",
+        "Manufacturer Part": "3362P-1-103",
+        "Supplier Footprint": "插件",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20171114/C118956_15106326650691117445.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "7e18ae3a913846e6aec412bfd4d4d758",
+        "Designator": "R?",
+        "Footprint": "c742a64fcf484789860a710b4bb01f07",
+        "3D Model": "0a010eac34e74d59b87521fde9509deb",
+        "3D Model Title": "3362P",
+        "3D Model Transform": "271.653,279.527,0,0,0,0,0,-49.803,-232.283",
+        "Value": "10kΩ",
+        "Tolerance": "±10%",
+        "Name": "={Value}",
+        "Description": "Resistance: Tolerance:±10% Tolerance:±10%"
+      },
+      "description": "Resistance: Tolerance:±10% Tolerance:±10%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230101/8DE88CE307117872B3EC0A02A45372FF.jpg"
+      ],
+      "source": "6eedf32241754473aaf373598f7d1f36|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660159160",
+      "custom_tags": "[\"Resistors\",\"Potentiometers, Variable Resistors\"]"
+    },
+    "8514a379a18e450d892b8769cfac5f43": {
+      "title": "DY-5173URD/SN-A3(EL)(HF)",
+      "attributes": {
+        "LCSC Part Name": "插件方形正红色",
+        "Supplier Part": "C7433013",
+        "Manufacturer": "TONYU(东裕)",
+        "Manufacturer Part": "DY-5173URD/SN-A3(EL)(HF)",
+        "Supplier Footprint": "DIP",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230626/CB56F36F82842D6F47472DECC7962655.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "01232631ea52454eb921d4513985b3c0",
+        "Designator": "U?",
+        "Footprint": "a90c99b8d42b4227869dc7e043e7fc5b",
+        "3D Model": "388130b0e7b241b08ca7a9fa59e9028e",
+        "3D Model Title": "LED-TH_L7.1-W2.4-H7.8-P2.54",
+        "3D Model Transform": "279.527,94.488,0,0,0,0,4.921,0,-137.795",
+        "Forward Voltage (VF)": "1.8V~2.4V",
+        "Power Dissipation": "50mW",
+        "Dominant Wavelength": "620nm~630nm",
+        "Luminous Intensity": "80mcd",
+        "Viewing Angle": "160°",
+        "Name": "={Manufacturer Part}",
+        "Description": "Forward Voltage (VF):1.8V~2.4V Forward Voltage (VF):1.8V~2.4V Power Dissipation:50mW Dominant Wavelength:620nm~630nm Dominant Wavelength:620nm~630nm Luminous Intensity:80mcd Luminous Intensity:80mcd Viewing Angle:160°"
+      },
+      "description": "Forward Voltage (VF):1.8V~2.4V Forward Voltage (VF):1.8V~2.4V Power Dissipation:50mW Dominant Wavelength:620nm~630nm Dominant Wavelength:620nm~630nm Luminous Intensity:80mcd Luminous Intensity:80mcd Viewing Angle:160°",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230912/7E5A0B43C84EE8CCA329E58CC9251C02.jpg"
+      ],
+      "source": "1d7f6147532e4a4ab56965b0d85dac90|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1725426007",
+      "custom_tags": "[\"Optoelectronics\",\"LED Indication - Discrete\"]"
+    },
+    "a50c93872529478b9d96d8a0abeecaad": {
+      "title": "Power-5V",
+      "attributes": {
+        "Global Net Name": "+5V",
+        "Name": "",
+        "Symbol": "1cc11475c95d41a2b8036bc90b82d1d3",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Footprint": ""
+      },
+      "description": "Power-5V",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "b07959542b3b48a1a4118cf5708700b6|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1723254128",
+      "custom_tags": "[]"
+    },
+    "fce79c5dda4e48ee9ccf22e56437a915": {
+      "title": "Ground-GND",
+      "attributes": {
+        "Symbol": "f4f08a775c8c453295ab8352eb7ed84f",
+        "Footprint": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "2e4e71fea06848c9a86eef0ed6338204|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1649575370",
+      "custom_tags": "[]"
+    },
+    "c6f977d915ad4afba4fe45d619ecb5a5": {
+      "title": "PZ254V-11-03P",
+      "attributes": {
+        "LCSC Part Name": "间距:2.54mm 1x3P 直插 方针",
+        "Supplier Part": "C2937625",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-11-03P",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200309/C492402_8335C3D49C4E4C618838D59BB1D024C1.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "43f7992ba8b947b6898e7f7ba220ee1c",
+        "Designator": "H?",
+        "Footprint": "f9831406a2d54a41b4242bbe22f19768",
+        "3D Model": "af4b4ddffc754c809db3fbd10e5ce24c",
+        "3D Model Title": "HDR-TH_3P-P2.54-M-LI-1X3P",
+        "3D Model Transform": "299.9994,100,0,0,0,0,0,0,-118.11",
+        "Pin Structure": "1x3P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "Policy",
+        "Mounting Type": "Direct Insert",
+        "Number of Rows": "Single Row",
+        "Number of Pins": "3P",
+        "Current Rating (Max)": "3A",
+        "Voltage Rating (Max)": "250V",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Operating Temperature Range": "-40℃~+105℃",
+        "Color": "Black",
+        "Name": "={Manufacturer Part}",
+        "Description": "Pin Structure:1x3P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Policy Mounting Type:Direct Insert Number of Rows:Single Row Number of Pins:3P Current Rating (Max):3A Voltage Rating (Max):250V Length of Mating Pin:6mm Insulation Height:2.5mm Lengt"
+      },
+      "description": "Pin Structure:1x3P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Policy Mounting Type:Direct Insert Number of Rows:Single Row Number of Pins:3P Current Rating (Max):3A Voltage Rating (Max):250V Length of Mating Pin:6mm Insulation Height:2.5mm Lengt",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230105/7B8D268E2210B16DF24CE0D332FBA475.jpg"
+      ],
+      "source": "3c2517dd0d3741b3a6071ea8b3f9b7e9|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660169950",
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]"
+    },
+    "810a1b31853a46a8a239be9d03ac8bef": {
+      "title": "PZ254V-11-04P",
+      "attributes": {
+        "LCSC Part Name": "间距:2.54mm 1x4P 直插 方针",
+        "Supplier Part": "C2691448",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-11-04P",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200309/C492403_F9F19131791D08044AD4F84F8E751A34.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "282fb75aebab4ac3b18224b6b9e6888b",
+        "Designator": "H?",
+        "Footprint": "220da39cf67e4c7782372b450990d9fe",
+        "3D Model": "69e0934d9b9245f6ab499bc5a319b3aa",
+        "3D Model Title": "HDR-TH_4P-P2.54-M-LI-1X4P",
+        "3D Model Transform": "399.999,104.7242,0,0,0,0,0,0,-118.11",
+        "Pin Structure": "1x4P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "Square Pins",
+        "Mounting Type": "Straight",
+        "Number of Rows": "Plugin",
+        "Number of Pins": "4P",
+        "Current Rating (Max)": "3A",
+        "Voltage Rating (Max)": "250V",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Contact Material": "",
+        "Operating Temperature Range": "-40℃~+105℃",
+        "Color": "Black",
+        "Name": "={Manufacturer Part}",
+        "Description": "Pin Structure:1x4P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square Pins Mounting Type:Straight Number of Rows:Plugin Number of Pins:4P Current Rating (Max):3A Voltage Rating (Max):250V Length of Mating Pin:6mm Insulation Height:2.5mm Length of"
+      },
+      "description": "Pin Structure:1x4P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Square Pins Mounting Type:Straight Number of Rows:Plugin Number of Pins:4P Current Rating (Max):3A Voltage Rating (Max):250V Length of Mating Pin:6mm Insulation Height:2.5mm Length of",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230105/00619CE962F718DFFBF7BA0B8E047AEE.jpg"
+      ],
+      "source": "f70eda5267b34d9799800488a27be0c6|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660164286",
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]"
+    },
+    "5b45a45699064ce7a7665387aedf3c52": {
+      "title": "Netport-IN",
+      "attributes": {
+        "Symbol": "c393c7914185421aaa3dcae01ea8ab4b",
+        "Footprint": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "1e49409bec974672828f01a773e33450|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1649575456",
+      "custom_tags": "[]"
+    },
+    "fdd0686a5a0040d98359239e4b203372": {
+      "title": "7805_C305416",
+      "attributes": {
+        "LCSC Part Name": "输入35V 输出5V 1.5A",
+        "Supplier Part": "C305416",
+        "Manufacturer": "BLUE ROCKET(蓝箭)",
+        "Manufacturer Part": "7805",
+        "Supplier Footprint": "TO-220",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181115/C305416_FD6F1A8907A46185EE81ECFB3F9335E6.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "6d54a10df2d046fc9940acc4a449e422",
+        "Designator": "U?",
+        "Footprint": "1e192dfd18cc4f98905e1b36d6e79cb7",
+        "3D Model": "37b5e9fc6b50491dae7b150eb9821ae3",
+        "3D Model Title": "TO-220-3_L10.0-W4.5-P2.54-L",
+        "3D Model Transform": "397.637,177.165,0,180,0,0,-0.004,19.88,-78.74",
+        "Output Type": "",
+        "Maximum Input Voltage": "35V",
+        "Output Voltage": "5V",
+        "MAX Output Current": "1.5A",
+        "Power Supply Rejection Ratio (PSRR)": "62dB@(120Hz)",
+        "Dropout Voltage": "2V@(1A)",
+        "Output Polarity": "Positive electrode",
+        "Number of Outputs": "1",
+        "Name": "={Manufacturer Part}",
+        "Description": "Output Type: Maximum Input Voltage:35V Output Voltage:5V Output Voltage:5V MAX Output Current:1.5A Power Supply Rejection Ratio (PSRR):62dB@(120Hz) Dropout Voltage:2V@(1A) Output Polarity:Positive electrode Number of Outputs:1"
+      },
+      "description": "Output Type: Maximum Input Voltage:35V Output Voltage:5V Output Voltage:5V MAX Output Current:1.5A Power Supply Rejection Ratio (PSRR):62dB@(120Hz) Dropout Voltage:2V@(1A) Output Polarity:Positive electrode Number of Outputs:1",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230109/2C10ADF4A3DD40F2B0909482C4A0F288.jpg"
+      ],
+      "source": "25bb9b79d87c43a0b920d619fc0ce6de|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660163654",
+      "custom_tags": "[\"Power Management (PMIC)\",\"Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\"]"
+    },
+    "fd80977ca1e44773b0122e5f96010885": {
+      "title": "QMB-09B-03",
+      "attributes": {
+        "LCSC Part Name": "无源蜂鸣器QMB-09B-03",
+        "Supplier Part": "C96256",
+        "Manufacturer": "华能",
+        "Manufacturer Part": "QMB-09B-03",
+        "Supplier Footprint": "插件,D=9mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210401/C96256_958B17753B5AD7CBFBCFFC7C095B4484.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "549c0c3f0ba4440aac4bbb9a2f76db27",
+        "Designator": "BUZZER?",
+        "Footprint": "052f80a4a28c458fb8ca00441718d9d1",
+        "3D Model": "2767802988f741b9aa74a81ff9e0d497",
+        "3D Model Title": "BUZ-TH_D9.0-H5.5-P4.0",
+        "3D Model Transform": "354.33,354.33,0,90,0,0,0,0,-177.165",
+        "Driver Circuitry": "Passive (external drive)",
+        "Technology": "Electromagnetic Type",
+        "Voltage - Supply": "2V~5V",
+        "Value": "2.7kHz",
+        "Sound Pressure Level(SPL)": "85dB",
+        "Diameter(φD)": "9mm",
+        "Height": "5.7mm",
+        "Name": "={Value}",
+        "Description": "Driver Circuitry:Passive (external drive) Technology:Electromagnetic Type Voltage - Supply:2V~5V Voltage - Supply:2V~5V Frequency:2.7kHz Sound Pressure Level(SPL):85dB Diameter(φD):9mm Height:5.7mm"
+      },
+      "description": "Driver Circuitry:Passive (external drive) Technology:Electromagnetic Type Voltage - Supply:2V~5V Voltage - Supply:2V~5V Frequency:2.7kHz Sound Pressure Level(SPL):85dB Diameter(φD):9mm Height:5.7mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221231/C54196D5C2CD650147671D568351CFF3.jpg"
+      ],
+      "source": "3e484f028b8f40908491f40a75a257be|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664136011",
+      "custom_tags": "[\"Audio Products / Vibration Motors\",\"Buzzers\"]"
+    }
+  },
+  "boards": {
+    "Board1": {
+      "schematic": "c55a87d4674c4c228e704e060351f1ac",
+      "pcb": "c76a081bb30d4207a2763d201238f2df"
+    }
+  },
+  "config": {
+    "title": "gas_detectionMQ6",
+    "cbbProject": 0,
+    "defaultSheet": "be3050e483f047b898e39ad89d00a663",
+    "editorVersion": "2.1.64.d1969c9c.217bcf"
+  }
+}
